@@ -53,3 +53,11 @@ Both greet and get_time were successfully tested using:
 
 Worker name: learn-mcp-step-01
 Cloudflare subdomain: stockroom-mcp-hamail
+
+## Reflection
+
+- **What I learned:** I learned how to build a remote MCP server using TypeScript, Cloudflare Workers, and the MCP SDK. I understood how Streamable HTTP allows AI clients to communicate with remote MCP servers, how to register tools using McpServer, and why createMcpHandler should create a fresh server instance for each request. I also learned how to test concurrent tool calls and connect my MCP server to Claude and ChatGPT.
+
+- **What was hard and how I got past it:** The most challenging part was connecting my local MCP server to Claude Desktop on Windows. Claude was not reading the configuration file I initially edited. I investigated the application logs, found the correct configuration path for the Windows Store version, and fixed the command configuration using cmd.exe and npx.cmd. I also learned how to verify the public HTTPS endpoint and distinguish an expected HTTP 405 response to a browser GET request from an actual connection failure.
+
+- **What I will learn next on my own:** I want to learn more about MCP authentication and OAuth, secure remote server connections, persistent storage with Cloudflare D1 and Neon, and how to build more advanced MCP tools and interactive MCP Apps. I also want to explore how to make MCP servers multi-tenant and production-ready.
