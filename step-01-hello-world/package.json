@@ -1,0 +1,25 @@
+
+{
+  "name": "learn-mcp-step-01",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "wrangler types && tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "agents": "^0.20.0",
+    "@modelcontextprotocol/server": "2.0.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.4.0",
+    "@types/node": "^22.9.0",
+    "typescript": "7.0.2",
+    "vitest": "^5.0.0",
+    "wrangler": "^4.0.0"
+  }
+}
